@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 
 export function HeroSection() {
@@ -9,6 +10,21 @@ export function HeroSection() {
     >
       <div className="container relative z-10">
         <div className="mx-auto max-w-3xl text-center">
+          <div className="flex justify-center mb-8">
+            <div
+              className="animate-fade-in-up rounded-full overflow-hidden border-4 border-primary/20 shadow-lg"
+              style={{ animationDelay: '0.1s' }}
+            >
+              <Image
+                src="/imagen01.jpeg"
+                alt="Emprendedor local"
+                width={128}
+                height={128}
+                className="h-32 w-32 object-cover"
+                priority
+              />
+            </div>
+          </div>
           <div
             className="animate-fade-in-up"
             style={{ animationDelay: '0.2s' }}
