@@ -19,7 +19,7 @@ export default function CitaDiagnosticoPage() {
               </p>
               <div className="mt-10">
                 <Button asChild size="lg">
-                  <Link href="#">Agendar cita</Link>
+                  <Link href="https://forms.gle/EcDHDLnkpWgP3QrdA" target="_blank">Agendar cita</Link>
                 </Button>
               </div>
             </div>
