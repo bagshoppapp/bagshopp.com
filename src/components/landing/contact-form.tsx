@@ -1,6 +1,6 @@
 'use client';
 
-import { useFormState } from 'react-dom';
+import { useActionState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import * as z from 'zod';
@@ -38,7 +38,7 @@ const initialState = {
 };
 
 export function ContactForm() {
-  const [state, formAction] = useFormState(handleFormSubmission, initialState);
+  const [state, formAction, isPending] = useActionState(handleFormSubmission, initialState);
   const { toast } = useToast();
 
   const form = useForm<FormValues>({
@@ -72,9 +72,6 @@ export function ContactForm() {
     <Form {...form}>
       <form
         action={formAction}
-        onSubmit={form.handleSubmit(() =>
-          formAction(new FormData(form.control._formValues))
-        )}
         className="space-y-6"
       >
         <FormField
@@ -123,9 +120,9 @@ export function ContactForm() {
         <Button
           type="submit"
           className="w-full"
-          disabled={form.formState.isSubmitting}
+          disabled={isPending}
         >
-          {form.formState.isSubmitting && (
+          {isPending && (
             <Loader2 className="mr-2 h-4 w-4 animate-spin" />
           )}
           Empezar ahora
