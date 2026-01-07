@@ -38,9 +38,7 @@ export function HeroSection() {
             style={{ animationDelay: '0.3s' }}
           >
             <p className="mt-6 text-lg leading-8 text-muted-foreground md:text-xl">
-              Acompañamos a emprendedores y negocios locales a mejorar su
-              presencia, atraer clientes y vender más con soluciones prácticas,
-              accesibles y sin complicaciones.
+              Empieza con un diagnóstico de tu negocio. Revisamos tu presencia actual, detectamos bloqueos y te mostramos un camino claro para mejorar tu visibilidad y ventas.
             </p>
           </div>
           <div
