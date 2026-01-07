@@ -48,7 +48,7 @@ export function HeroSection() {
             style={{ animationDelay: '0.4s' }}
           >
             <Button asChild size="lg">
-              <Link href="#contacto">Diagnóstico inicial de visibilidad</Link>
+              <Link href="https://forms.gle/EcDHDLnkpWgP3QrdA" target="_blank">Diagnóstico inicial de visibilidad</Link>
             </Button>
           </div>
         </div>
